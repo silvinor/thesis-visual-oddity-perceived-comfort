@@ -54,11 +54,24 @@ script: >-
 
 # Visual Oddity and Perceived Comfort in Everyday Scenes
 
-{%- comment -%}
-Section paths are relative to this page's own folder, so this file works
-whether the repo is checked out as `thesis/thesis1` or as the submodule
-`thesis/visual-oddity-perceived-comfort`.
-{%- endcomment -%}
+<div class="
+  meta-block
+  d-flex
+  flex-wrap
+  align-items-center
+  column-gap-2
+  small
+  text-body-secondary
+  mb-2
+  ">
+  <time datetime="{{ post.date | date_to_xmlschema }}"><i class="fa-regular fa-calendar" aria-hidden="true"></i> 6 December 2026</time>
+  <span aria-hidden="true">&middot;</span>
+  <span><i class="fa-solid fa-feather-pointed"></i> Silvino Rodrigues</span>
+  <span aria-hidden="true">&middot;</span>
+  <span><a class="text-decoration-none" href="https://raw.githubusercontent.com/silvinor/thesis-visual-oddity-perceived-comfort/main/published/2026_GDAP_Thesis_RODRIGUES_Silvino_%28Tsang%29.pdf"><i class="fa-regular fa-file-pdf"></i> Available in PDF</a></span>
+</div>
+
+
 {% assign here = page.path | remove: page.name %}
 
 {% assign path = here | append: "abstract.html" %}
